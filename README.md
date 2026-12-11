@@ -107,7 +107,7 @@ The analysis utilised the following tables:
 
 A dedicated calendar table, DimDate, was also created in Power BI to support time-based analysis.
 
-**Data Source:** [Click here to download the dataset](INSERT_DATASET_LINK)
+**Data Source:** [Click here to download the dataset](https://github.com/Arryke/FinSight-Financial-Analytics-Dashboard/blob/main/FinSight_Financial_Analytics_Project.xlsx)
 
 ## Data Modelling and Analysis
 
@@ -124,7 +124,9 @@ The following transformation steps were performed in Power Query:
 
 The dataset used a star schema, with FactFinancialTransactions as the central fact table connected to the relevant dimension tables.
 
-insert image...........
+<p align="center">
+  <img src="https://github.com/Arryke/FinSight-Financial-Analytics-Dashboard/blob/main/DataModel.png " alt="">
+</p>
 
 **3. Calendar Table Creation**
 
@@ -180,7 +182,15 @@ Cost of sales increased by 61.9%, while operating expenses grew by 78%, both exc
 
 Gross margin declined from 16.73% in 2024 to 11.67% in 2025, suggesting that a larger proportion of revenue was consumed by the cost of generating sales. The monthly gross margin trend revealed considerable fluctuations across the two years, with sharp declines in March, August and October. March 2025 recorded a particularly low gross margin of -25.06%, while October 2024 recorded -31.83%.
 
+<p align="center">
+  <img src="https://github.com/Arryke/FinSight-Financial-Analytics-Dashboard/blob/main/Gross%20Margin%20Trend.png" alt="">
+</p>
+
 Further analysis of cost of sales identified the purchase cost of goods sold as the largest contributor, amounting to approximately ₦2 billion, followed by importation and customs clearance at approximately ₦565 million. In contrast, direct repackaging and consumables, as well as inventory shrinkage and damaged goods, contributed relatively little to total cost of sales.
+
+<p align="center">
+  <img src="https://github.com/Arryke/FinSight-Financial-Analytics-Dashboard/blob/main/Cost%20of%20Sales%20Breakdown.png" alt="">
+</p>
 
 **3. Operating Expense Drivers**
 
@@ -194,15 +204,23 @@ Across the combined operating and other expense categories, the largest contribu
 
 Staff salaries and diesel expenses together accounted for more than half of operating expenses, highlighting significant payroll and energy cost pressures.
 
+<p align="center">
+  <img src="https://github.com/Arryke/FinSight-Financial-Analytics-Dashboard/blob/main/Total%20Expense%20Breakdown.png" alt="">
+</p>
+
 **4. Branch Performance and Cost Efficiency**
 
-The branch analysis revealed that all branches recorded losses. Lagos Mainland (Ikeja) generated the highest revenue at approximately ₦819 million but also carried the highest cost of sales at ₦738 million. On the other hand, Kano Commercial, Ibadan Bodija and Benin Sapele Road retained little or none of their revenue after accounting for cost of sales.
+The branch analysis revealed that all branches recorded losses. Lagos Mainland (Ikeja) generated the highest revenue at approximately ₦819 million but also carried the highest cost of sales at ₦738 million. On the other hand, Kano Commercial, Ibadan Bodija, and Benin Sapele Road retained little or none of their revenue after accounting for cost of sales.
 
 Abuja Central was the most cost-efficient branch: revenue grew 54.1% while costs grew more slowly, narrowing its net loss before tax by 24.0%.
 
 **5. Departmental Expense Distribution**
 
 The departmental expense analysis identified Facilities and Administration as the largest cost-incurring department, accounting for approximately 52% of expenditure across the top four departments. Logistics and Fleet followed with 17%, while Finance and Accounting and Sales and Commercial accounted for smaller proportions. Unassigned departmental expenses amounted to approximately ₦41.58 million, indicating a need for improved transaction allocation and financial accountability.
+
+<p align="center">
+  <img src="https://github.com/Arryke/FinSight-Financial-Analytics-Dashboard/blob/main/Expensebreakdown%20by%20Department.png" alt="">
+</p>
 
 **6. Answering the Central Business Question**
 
