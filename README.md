@@ -214,6 +214,10 @@ The branch analysis revealed that all branches recorded losses. Lagos Mainland (
 
 Abuja Central was the most cost-efficient branch: revenue grew 54.1% while costs grew more slowly, narrowing its net loss before tax by 24.0%.
 
+<p align="center">
+  <img src="https://github.com/Arryke/FinSight-Financial-Analytics-Dashboard/blob/main/Revenue%20vs%20CostofSales%20by%20Department.png" alt="">
+</p>
+
 **5. Departmental Expense Distribution**
 
 The departmental expense analysis identified Facilities and Administration as the largest cost-incurring department, accounting for approximately 52% of expenditure across the top four departments. Logistics and Fleet followed with 17%, while Finance and Accounting and Sales and Commercial accounted for smaller proportions. Unassigned departmental expenses amounted to approximately ₦41.58 million, indicating a need for improved transaction allocation and financial accountability.
@@ -228,7 +232,8 @@ Revenue growth did not translate into improved profitability because the company
 
 Therefore, the findings point to a margin compression and cost-control challenge rather than an inability to generate revenue.
 
-**Click here to interact with the dashboard:** [INSERT POWER BI DASHBOARD LINK]
+**Click here to interact with the dashboard:** [Click here to interact with the dashboard](https://github.com/Arryke/FinSight-Financial-Analytics-Dashboard/blob/main/Finsighttt.pbix)
+
 
 ## Recommendations
 
