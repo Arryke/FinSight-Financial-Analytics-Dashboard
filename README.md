@@ -4,14 +4,19 @@
 
 ## Executive Summary 
 FinSight Distribution & Consumer Products Ltd. is a mid-sized Nigerian FMCG distributor. Between 2024 and 2025 its revenue grew strongly, yet the business made a loss before tax in both years, and bank balances and operating cash flows did not reflect the growth. Leadership needed to know why revenue growth is not turning into profit and where in the cost base the problem sits.
-<p align="center">
-  <img src="" alt="">
+
+<p 
+  align="center">
+  <img src="<p align="center">
+  <img src="https://github.com/Arryke/FinSight-Financial-Analytics-Dashboard/blob/main/Dashboard%20snapshot.png" alt="">
 </p>
-Key findings:
+
+**Key findings:**
+
 - Revenue grew by 52.6%, from ₦1.41 billion in 2024 to ₦2.15 billion in 2025, but the net loss before tax roughly doubled, from ₦691.10 million to ₦1.38 billion (shown as −99.0% year over year on the dashboard).
 - Costs grew faster than sales. Cost of sales rose by 61.9% and operating expenses by 78%, so gross margin fell from 16.73% to 11.67%.
 - The biggest cost drivers were the purchase cost of goods (about ₦2 billion) and importation and customs clearance (about ₦565 million) in cost of sales, and gross staff salaries (about ₦750 million), diesel and fuel (about ₦678 million) and outbound freight and delivery (about ₦287 million) in expenses.
-- All branches made a loss. Lagos Mainland (Ikeja) earns the most revenue (about ₦819 million) but carries the highest cost of sales, while Enugu Independence Layout is the most efficient branch, with a gross margin of 38.67%.
+- All branches made a loss. Lagos Mainland (Ikeja) earns the most revenue (about ₦819 million) but carries the highest cost of sales. Abuja Central is the most efficient branch, with a gross margin of 27.7% and positive change of the net profit before tax year-on-year change (24%).
 - Facilities and Administration account for 52% of spend across the top four departments, followed by Logistics and Fleet at 17%.
   
 In short, FinSight is selling more but keeping less of each naira sold. This is a margin and cost-control problem, not a sales problem.
