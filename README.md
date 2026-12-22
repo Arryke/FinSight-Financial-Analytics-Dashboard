@@ -7,9 +7,10 @@ FinSight Distribution & Consumer Products Ltd. is a mid-sized Nigerian FMCG dist
 
 <p 
   align="center">
-  <img src="<p align="center">
   <img src="https://github.com/Arryke/FinSight-Financial-Analytics-Dashboard/blob/main/Dashboard%20snapshot.png" alt="">
 </p>
+
+**Sources:** [Dashboard Report](https://github.com/Arryke/FinSight-Financial-Analytics-Dashboard/blob/main/Finsighttt.pbix) | [Data Source & Project brief](https://github.com/Arryke/FinSight-Financial-Analytics-Dashboard/blob/main/FinSight_Financial_Analytics_Project.xlsx)
 
 **Key findings:**
 
