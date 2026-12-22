@@ -10,7 +10,7 @@ FinSight Distribution & Consumer Products Ltd. is a mid-sized Nigerian FMCG dist
   <img src="https://github.com/Arryke/FinSight-Financial-Analytics-Dashboard/blob/main/Dashboard%20snapshot.png" alt="">
 </p>
 
-**Sources:** [Dashboard Report](https://github.com/Arryke/FinSight-Financial-Analytics-Dashboard/blob/main/Finsighttt.pbix) | [Data Source & Project brief](https://github.com/Arryke/FinSight-Financial-Analytics-Dashboard/blob/main/FinSight_Financial_Analytics_Project.xlsx)
+**Sources:** [Dashboard Report](https://github.com/Arryke/FinSight-Financial-Analytics-Dashboard/blob/main/Finsight%20Financial%20Analytics%20Dashboard.pbix) | [Data Source & Project brief](https://github.com/Arryke/FinSight-Financial-Analytics-Dashboard/blob/main/FinSight_Financial_Analytics_Project.xlsx)
 
 **Key findings:**
 
@@ -26,7 +26,7 @@ In short, FinSight is selling more but keeping less of each naira sold. This is 
 
 FinSight Distribution & Consumer Products Ltd. is a mid-sized Nigerian FMCG distribution company with wholesale and retail operations across Lagos, Abuja, Port Harcourt, Ibadan, Kano, Benin City and Enugu. Despite experiencing significant revenue growth between 2024 and 2025, the company faced increasing cost pressures, declining gross margins and continued losses before tax. This raised an important business question: **Why is revenue growth not translating into improved profitability?**
 
-In this project, I worked in the role of a Power BI Analyst to investigate the company's financial performance, identify the major cost drivers and evaluate profitability across branches and departments. To investigate these challenges, I developed an interactive Power BI reporting solution comprising a Profit & Loss Statement, an Executive Financial Dashboard and a Departmental Breakdown report. The solution enables users to examine financial performance across reporting periods, identify significant expense categories, compare branch-level performance and investigate departmental expenditure.
+In this project, I worked as a Power BI Analyst to investigate the company's financial performance, identify key cost drivers, and evaluate profitability across branches and departments. To investigate these challenges, I developed an interactive Power BI reporting solution comprising a Profit & Loss Statement, an Executive Financial Dashboard and a Departmental Breakdown report. The solution lets users review financial performance across reporting periods, identify key expense categories, compare branch-level performance, and investigate departmental spending.
 
 ## Project Scope
 
@@ -252,7 +252,7 @@ Revenue growth did not translate into improved profitability because the company
 
 Therefore, the findings point to a margin compression and cost-control challenge rather than an inability to generate revenue.
 
-**Click here to interact with the dashboard:** [Click here to interact with the dashboard](https://github.com/Arryke/FinSight-Financial-Analytics-Dashboard/blob/main/Finsighttt.pbix)
+[Click here to interact with the dashboard](https://github.com/Arryke/FinSight-Financial-Analytics-Dashboard/blob/main/Finsight%20Financial%20Analytics%20Dashboard.pbix)
 
 
 ## Recommendations
