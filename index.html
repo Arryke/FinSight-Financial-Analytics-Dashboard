@@ -1,0 +1,470 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>FinSight Distribution &amp; Consumer Products Ltd. | Financial Analytics</title>
+
+<style>
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+ margin:0;
+ background:#fff;
+ color:#192e40;
+ font:16px/1.7 system-ui,-apple-system,Segoe UI,sans-serif
+}
+header,main,footer{
+ max-width:1120px;
+ margin:auto;
+ padding-left:clamp(18px,5vw,56px);
+ padding-right:clamp(18px,5vw,56px)
+}
+header{
+ border-top:6px solid #126d65;
+ padding-top:36px;
+ padding-bottom:30px;
+ border-bottom:1px solid #dbe5e8
+}
+h1{
+ font-size:clamp(2.5rem,6.5vw,5.4rem);
+ line-height:1.04;
+ letter-spacing:-.055em;
+ max-width:950px;
+ margin:0 0 16px;
+ color:#12364a
+}
+h2{
+ font-size:clamp(1.55rem,3vw,2.15rem);
+ line-height:1.25;
+ margin:0 0 16px;
+ color:#12364a
+}
+h3{line-height:1.35;color:#126d65}
+p{margin:0 0 1em}
+a{color:#126d65;overflow-wrap:anywhere}
+a:hover{color:#0a504b}
+.subtitle{
+ font-size:clamp(1.2rem,3vw,1.8rem);
+ font-weight:600;
+ line-height:1.3;
+ margin:0 0 8px;
+ color:#37566a
+}
+.tag{
+ display:inline-block;
+ border-left:3px solid #c39342;
+ padding-left:10px;
+ margin-top:8px;
+ font-size:.8rem;
+ letter-spacing:.14em;
+ font-weight:700;
+ color:#126d65
+}
+nav{
+ display:flex;
+ flex-wrap:wrap;
+ gap:10px;
+ margin-top:22px
+}
+nav a{
+ border:1px solid #b8d4d0;
+ border-radius:8px;
+ padding:8px 15px;
+ text-decoration:none;
+ font-weight:600;
+ background:#fff;
+ color:#126d65;
+ transition:background .15s,border-color .15s
+}
+/* All buttons are white until clicked */
+nav a:hover,
+nav a:focus{
+ background:#fff;
+ color:#126d65;
+ border-color:#126d65
+}
+/* Only the selected button becomes dark green */
+nav a.is-selected{
+ background:#126d65;
+ color:#fff;
+ border-color:#126d65
+}
+main{padding-top:8px;padding-bottom:32px}
+section{
+ padding:28px 0;
+ border-bottom:1px solid #dbe5e8;
+ scroll-margin-top:12px
+}
+section p:last-child{margin-bottom:0}
+section h2{
+ border-left:4px solid #126d65;
+ padding-left:12px
+}
+img{
+ display:block;
+ max-width:100%;
+ width:100%;
+ height:auto;
+ margin:18px auto;
+ border:1px solid #dbe5e8;
+ border-radius:10px
+}
+.chart-image{
+ display:block;
+ width:100%;
+ height:auto;
+ margin:18px 0;
+ border:1px solid #dbe5e8;
+ border-radius:10px;
+ box-shadow:0 4px 18px #12364a0a
+}
+.dashboard{
+ margin:24px 0 16px;
+ padding:16px;
+ border:1px solid #dbe5e8;
+ border-radius:14px;
+ background:#fff;
+ box-shadow:0 6px 24px #12364a0a
+}
+.dashboard figcaption{
+ display:flex;
+ flex-wrap:wrap;
+ align-items:baseline;
+ gap:8px 16px
+}
+.dashboard figcaption span{
+ font-size:.72rem;
+ letter-spacing:.09em;
+ color:#126d65;
+ font-weight:700
+}
+.dashboard img{
+ width:100%;
+ margin:12px 0 0;
+ border-radius:6px
+}
+ul,ol{padding-left:1.5em}
+li{margin-bottom:.45em}
+strong{color:#12364a}
+footer{padding-top:20px;padding-bottom:36px}
+a:focus-visible{
+ outline:2px solid #126d65;
+ outline-offset:3px
+}
+@media(max-width:600px){
+ .dashboard{padding:10px}
+ nav a{padding:6px 10px;font-size:.9rem}
+}
+@media print{
+ nav{display:none}
+ section{break-inside:auto}
+}
+</style>
+</head>
+
+<body>
+<header>
+<h1>FinSight Distribution &amp; Consumer Products Ltd.</h1>
+<p class="subtitle">Why Revenue Growth Is Not Translating into Profit (2024 vs 2025)</p>
+<p class="tag">POWER BI</p>
+
+<nav aria-label="Project navigation">
+<a href="#executive-summary">Executive Summary</a>
+<a href="#project-overview">Overview</a>
+<a href="#findings">Findings</a>
+<a href="#method">Method</a>
+<a href="#recommendations">Recommendations</a>
+</nav>
+</header>
+
+<main>
+
+<section id="executive-summary">
+<h2>Executive Summary</h2>
+
+<p>FinSight Distribution &amp; Consumer Products Ltd. is a mid-sized Nigerian FMCG distributor. Between 2024 and 2025 its revenue grew strongly, yet the business made a loss before tax in both years, and bank balances and operating cash flows did not reflect the growth. Leadership needed to know why revenue growth is not turning into profit and where in the cost base the problem sits.</p>
+
+<figure class="dashboard">
+<figcaption>
+<span>01 / DASHBOARD PREVIEW</span>
+<strong>Executive Financial Dashboard</strong>
+</figcaption>
+<img class="chart-image"
+src="https://raw.githubusercontent.com/Arryke/FinSight-Financial-Analytics-Dashboard/main/Dashboard%20snapshot.png"
+alt="Executive Financial Dashboard"
+loading="eager">
+</figure>
+
+<p><strong>Sources:</strong>
+<a href="https://raw.githubusercontent.com/Arryke/FinSight-Financial-Analytics-Dashboard/main/Finsight%20Financial%20Analytics%20Dashboard.pbix">Dashboard Report</a> |
+<a href="https://raw.githubusercontent.com/Arryke/FinSight-Financial-Analytics-Dashboard/main/FinSight_Financial_Analytics_Project.xlsx">Data Source &amp; Project brief</a>
+</p>
+
+<p><strong>Key findings:</strong></p>
+<ul>
+<li>Revenue grew by 52.6%, from ₦1.41 billion in 2024 to ₦2.15 billion in 2025, but the net loss before tax roughly doubled, from ₦691.10 million to ₦1.38 billion (shown as −99.0% year over year on the dashboard).</li>
+<li>Costs grew faster than sales. Cost of sales rose by 61.9% and operating expenses by 78%, so gross margin fell from 16.73% to 11.67%.</li>
+<li>The biggest cost drivers were the purchase cost of goods (about ₦2 billion) and importation and customs clearance (about ₦565 million) in cost of sales, and gross staff salaries (about ₦750 million), diesel and fuel (about ₦678 million) and outbound freight and delivery (about ₦287 million) in expenses.</li>
+<li>All branches made a loss. Lagos Mainland (Ikeja) earns the most revenue (about ₦819 million) but carries the highest cost of sales. Abuja Central is the most efficient branch, with a gross margin of 27.7% and positive change of the net profit before tax year-on-year change (24%).</li>
+<li>Facilities and Administration account for 52% of spend across the top four departments, followed by Logistics and Fleet at 17%.</li>
+</ul>
+
+<p>In short, FinSight is selling more but keeping less of each naira sold. This is a margin and cost-control problem, not a sales problem.</p>
+</section>
+
+<section id="project-overview">
+<h2>Overview</h2>
+<p>FinSight Distribution &amp; Consumer Products Ltd. is a mid-sized Nigerian FMCG distribution company with wholesale and retail operations across Lagos, Abuja, Port Harcourt, Ibadan, Kano, Benin City and Enugu. Despite experiencing significant revenue growth between 2024 and 2025, the company faced increasing cost pressures, declining gross margins and continued losses before tax. This raised an important business question: <strong>Why is revenue growth not translating into improved profitability?</strong></p>
+
+<p>In this project, I worked as a Power BI Analyst to investigate the company's financial performance, identify key cost drivers, and evaluate profitability across branches and departments. To investigate these challenges, I developed an interactive Power BI reporting solution comprising a Profit &amp; Loss Statement, an Executive Financial Dashboard and a Departmental Breakdown report. The solution lets users review financial performance across reporting periods, identify key expense categories, compare branch-level performance, and investigate departmental spending.</p>
+</section>
+
+<section id="scope">
+<h2>Project Scope</h2>
+<p>The project focuses on three main areas:</p>
+
+<p><strong>1. Profit &amp; Loss Statement</strong></p>
+<p>This section provides a structured view of the company's financial performance across reporting periods and branches. It includes:</p>
+<ul>
+<li>Revenue and cost of sales.</li>
+<li>Gross margin.</li>
+<li>Operating expenses.</li>
+<li>Other income and expenses.</li>
+<li>Net profit before tax.</li>
+<li>Branch-level financial performance with year-based filtering.</li>
+</ul>
+
+<p><strong>2. Executive Financial Dashboard</strong></p>
+<p>This section provides a high-level overview of financial performance and investigates the relationship between revenue growth and profitability. It includes:</p>
+<ul>
+<li>Key financial indicators, including revenue, cost of sales, gross profit, gross margin, operating expenses, and net profit before tax.</li>
+<li>Year-on-year comparisons of major financial indicators.</li>
+<li>Gross margin trends across reporting periods.</li>
+<li>Cost of sales breakdown by expense category.</li>
+<li>Operating expense analysis to identify major contributors to rising costs.</li>
+<li>Date and branch slicers for interactive exploration.</li>
+</ul>
+
+<p><strong>3. Departmental Breakdown</strong></p>
+<p>This section examines expenditure distribution and financial performance across departments and branches. It includes:</p>
+<ul>
+<li>Expense and revenue distribution by department.</li>
+<li>Identification of major departmental cost contributors.</li>
+<li>Comparison of revenue and cost of sales across branches.</li>
+<li>Branch-level cost efficiency and gross margin analysis.</li>
+<li>Identification of unassigned departmental expenditure requiring further investigation.</li>
+</ul>
+<p>Interactive filters allow users to explore financial performance across different years, months, and branches.</p>
+</section>
+
+<section id="objective">
+<h2>Business Objective</h2>
+<p>The primary objective of this project was to develop an interactive Power BI financial reporting solution to investigate why increasing revenue was not translating into improved profitability.</p>
+<p>Specifically, the project aimed to:</p>
+<ul>
+<li>Build a clean and reliable financial data model using a star schema.</li>
+<li>Develop a standardised and interactive Profit &amp; Loss statement.</li>
+<li>Monitor key financial indicators and compare performance between 2024 and 2025.</li>
+<li>Identify the major cost drivers contributing to the increase in cost of sales and operating expenses.</li>
+<li>Evaluate branch-level financial performance and cost efficiency.</li>
+<li>Examine departmental expenditure distribution and identify areas requiring improved cost accountability.</li>
+<li>Translate financial findings into practical recommendations to support executive decision-making.</li>
+</ul>
+</section>
+
+<section id="purpose">
+<h2>Document Purpose</h2>
+<p>It is intended to help readers understand the financial analysis presented in the Power BI report, the business questions addressed and how the interactive dashboard can support financial performance monitoring and management decisions.</p>
+</section>
+
+<section id="use-cases">
+<h2>Use Cases</h2>
+<p>The dashboard is intended to serve as a financial performance monitoring and decision-support tool. Potential stakeholders and applications include:</p>
+<p><strong>Business Owners and Executive Management:</strong> Monitor revenue, cost of sales, operating expenses, gross margins and profit before tax to evaluate overall financial performance and identify areas requiring management attention.</p>
+<p><strong>Finance and Accounting Teams:</strong> Review the Profit &amp; Loss statement, track financial movements across reporting periods and investigate significant changes in revenue, expenditure and profitability.</p>
+<p><strong>Branch Managers:</strong> Compare branch-level revenue, cost of sales and gross margins to identify differences in financial performance and areas where cost efficiency may need improvement.</p>
+<p><strong>Department Heads:</strong> Examine departmental expenditure, identify major cost contributors and support more effective budget monitoring and expenditure control.</p>
+<p><strong>Procurement and Operations Teams:</strong> Investigate the increasing cost of goods sold, importation, customs clearance, diesel and distribution-related expenses to identify opportunities for cost optimisation.</p>
+</section>
+
+<section id="skills">
+<h2>Skills Demonstrated</h2>
+<ul>
+<li>Financial data analysis and interpretation.</li>
+<li>Data cleaning and transformation using Power Query.</li>
+<li>Data modelling and relationship management.</li>
+<li>DAX measures and calculated metrics.</li>
+<li>Time intelligence and year-on-year analysis.</li>
+<li>Interactive dashboard development.</li>
+<li>Data visualisation and storytelling.</li>
+<li>Business insight communication and recommendation development.</li>
+</ul>
+</section>
+
+<section id="data">
+<h2>Data Source</h2>
+<p>The project used an Excel workbook containing eight worksheets, providing financial transaction records and supporting dimensional information.</p>
+<p>The analysis utilised the following tables:</p>
+<ul>
+<li><strong>FactFinancialTransactions:</strong> The central fact table containing approximately 4,500 financial transactions, including transaction dates, naira amounts and references to the relevant dimensions.</li>
+<li><strong>DimAccount:</strong> Contains account information used to classify transactions into financial statement categories and Profit &amp; Loss lines.</li>
+<li><strong>DimBranch:</strong> Contains branch-level information, including branch names and geographical locations.</li>
+<li><strong>DimDepartment:</strong> Contains departmental information used to analyse the distribution of financial expenditure and income.</li>
+<li><strong>DimCostCentre:</strong> Contains cost-centre information used to examine functional cost allocation and expenditure patterns.</li>
+</ul>
+<p>A dedicated calendar table, DimDate, was also created in Power BI to support time-based analysis.</p>
+<p><strong>Data Source:</strong>
+<a href="https://raw.githubusercontent.com/Arryke/FinSight-Financial-Analytics-Dashboard/main/FinSight_Financial_Analytics_Project.xlsx">Click here to download the dataset</a>
+</p>
+</section>
+
+<section id="method">
+<h2>Data Modelling and Analysis</h2>
+
+<p><strong>1. Data Cleaning and Transformation</strong></p>
+<p>The following transformation steps were performed in Power Query:</p>
+<ul>
+<li>Promoted the first row to headers in DimDepartment and DimCostCentre to ensure that the fields were correctly named.</li>
+<li>Applied Trim and Clean transformations to text fields to remove unnecessary spaces and non-printable characters that could affect data consistency and relationships.</li>
+<li>Replaced missing department and cost-centre names in the fact table with "Unassigned" to ensure that transactions were retained during analysis.</li>
+<li>Created corresponding Unassigned records in DimDepartment and DimCostCentre to maintain valid relationships within the model.</li>
+</ul>
+
+<p><strong>2. Data Modelling</strong></p>
+<p>The dataset used a star schema, with FactFinancialTransactions as the central fact table connected to the relevant dimension tables.</p>
+<p>
+<img class="chart-image"
+src="https://raw.githubusercontent.com/Arryke/FinSight-Financial-Analytics-Dashboard/main/DataModel.png"
+alt="Financial data model — star schema"
+loading="lazy">
+</p>
+
+<p><strong>3. Calendar Table Creation</strong></p>
+<p>A dynamic calendar table, DimDate, was created in DAX to span the earliest and latest transaction dates. It was marked as the official date table in Power BI and connected to the transaction date in the fact table. This supports consistent date filtering, monthly and quarterly analysis, and time-intelligence calculations.</p>
+<p>The table includes:</p>
+<ul>
+<li>Date.</li>
+<li>Year.</li>
+<li>Month number.</li>
+<li>Month name.</li>
+<li>Quarter.</li>
+</ul>
+
+<p><strong>4. DAX Measures and Time Intelligence</strong></p>
+<p>Dedicated measure tables were created to organise financial calculations and time-based comparisons.</p>
+<p>The P&amp;L Statement and Key Performance Indicators (KPIs) measure table contains calculations for:</p>
+<ul>
+<li>Revenue.</li>
+<li>Cost of sales.</li>
+<li>Gross margin.</li>
+<li>Operating expenses.</li>
+<li>Other income and expenses.</li>
+<li>Net profit before tax.</li>
+</ul>
+<p>The Year-on-Year_Change measure table contains calculations for comparing:</p>
+<ul>
+<li>Revenue growth.</li>
+<li>Cost of sales growth.</li>
+<li>Gross profit growth.</li>
+<li>Gross margin changes.</li>
+<li>Operating expense growth.</li>
+<li>Net profit before tax changes.</li>
+</ul>
+
+<p><strong>5. Assumptions and Limitations</strong></p>
+<p>Transactions without department or cost-centre assignments were classified as Unassigned rather than excluded from the analysis. A significant volume of unassigned transactions may affect the reliability of departmental and cost-centre conclusions.</p>
+<p>Departments have different responsibilities, with some primarily recording income and others incurring expenditure. Therefore, the departmental expense breakdown focuses on debit-related departments to provide a more meaningful view of cost distribution.</p>
+</section>
+
+<section id="findings">
+<h2>Data Analysis and Visualization</h2>
+<p>The Power BI report combines KPI cards, financial statement matrices, bar charts, column charts, line charts, donut charts, scatter plots and year-on-year comparison measures to communicate financial performance.</p>
+
+<p><strong>1. Overall Financial Performance</strong></p>
+<p>Revenue increased by 52.6%, from approximately ₦1.41 billion in 2024 to ₦2.15 billion in 2025. However, this growth did not translate into improved profitability.</p>
+<p>Cost of sales increased by 61.9%, while operating expenses grew by 78%, both exceeding the rate of revenue growth. Consequently, the company's gross margin declined from 16.73% to 11.67%, representing a reduction of approximately 5.1 percentage points. The analysis highlights a growing gap between revenue generation and cost management, indicating that the company retained a smaller proportion of revenue after accounting for direct costs.</p>
+
+<p><strong>2. Gross Margin Performance and Cost of Sales</strong></p>
+<p>Gross margin declined from 16.73% in 2024 to 11.67% in 2025, suggesting that a larger proportion of revenue was consumed by the cost of generating sales. The monthly gross margin trend revealed considerable fluctuations across the two years, with sharp declines in March, August and October. March 2025 recorded a particularly low gross margin of -25.06%, while October 2024 recorded -31.83%.</p>
+<img class="chart-image"
+src="https://raw.githubusercontent.com/Arryke/FinSight-Financial-Analytics-Dashboard/main/Gross%20Margin%20Trend.png"
+alt="Monthly gross margin trend" loading="lazy">
+
+<p>Further analysis of cost of sales identified the purchase cost of goods sold as the largest contributor, amounting to approximately ₦2 billion, followed by importation and customs clearance at approximately ₦565 million. In contrast, direct repackaging and consumables, as well as inventory shrinkage and damaged goods, contributed relatively little to total cost of sales.</p>
+<img class="chart-image"
+src="https://raw.githubusercontent.com/Arryke/FinSight-Financial-Analytics-Dashboard/main/Cost%20of%20Sales%20Breakdown.png"
+alt="Cost of sales breakdown" loading="lazy">
+
+<p><strong>3. Operating Expense Drivers</strong></p>
+<p>Operating expenses increased by 78%, significantly exceeding revenue growth of 52.6%.</p>
+<p>Across the combined operating and other expense categories, the largest contributors were:</p>
+<ul>
+<li>Gross staff salaries and wages: approximately ₦750 million.</li>
+<li>Diesel and fuel expenses: approximately ₦678 million.</li>
+<li>Secondary outbound freight and delivery: approximately ₦287 million.</li>
+</ul>
+<p>Staff salaries and diesel expenses together accounted for more than half of operating expenses, highlighting significant payroll and energy cost pressures.</p>
+<img class="chart-image"
+src="https://raw.githubusercontent.com/Arryke/FinSight-Financial-Analytics-Dashboard/main/Total%20Expense%20Breakdown.png"
+alt="Total expense breakdown" loading="lazy">
+
+<p><strong>4. Branch Performance and Cost Efficiency</strong></p>
+<p>The branch analysis revealed that all branches recorded losses. Lagos Mainland (Ikeja) generated the highest revenue at approximately ₦819 million but also carried the highest cost of sales at ₦738 million. On the other hand, Kano Commercial, Ibadan Bodija, and Benin Sapele Road retained little or none of their revenue after accounting for cost of sales.</p>
+<p>Abuja Central was the most cost-efficient branch: revenue grew 54.1% while costs grew more slowly, narrowing its net loss before tax by 24.0%.</p>
+<img class="chart-image"
+src="https://raw.githubusercontent.com/Arryke/FinSight-Financial-Analytics-Dashboard/main/Revenue%20vs%20CostofSales%20by%20Department.png"
+alt="Revenue vs. cost of sales by department" loading="lazy">
+
+<p><strong>5. Departmental Expense Distribution</strong></p>
+<p>The departmental expense analysis identified Facilities and Administration as the largest cost-incurring department, accounting for approximately 52% of expenditure across the top four departments. Logistics and Fleet followed with 17%, while Finance and Accounting and Sales and Commercial accounted for smaller proportions. Unassigned departmental expenses amounted to approximately ₦41.58 million, indicating a need for improved transaction allocation and financial accountability.</p>
+<img class="chart-image"
+src="https://raw.githubusercontent.com/Arryke/FinSight-Financial-Analytics-Dashboard/main/Expensebreakdown%20by%20Department.png"
+alt="Expense breakdown by department" loading="lazy">
+
+<p><strong>6. Answering the Central Business Question</strong></p>
+<p>Revenue growth did not translate into improved profitability because the company's cost base increased faster than sales. Cost of sales grew by 61.9%, reducing gross margin, while operating expenses increased by 78% against revenue growth of 52.6%. The major contributors to this pressure included the purchase and importation of goods, staff salaries and wages, and diesel and fuel expenses.</p>
+<p>Therefore, the findings point to a margin compression and cost-control challenge rather than an inability to generate revenue.</p>
+<p><a href="https://raw.githubusercontent.com/Arryke/FinSight-Financial-Analytics-Dashboard/main/Finsight%20Financial%20Analytics%20Dashboard.pbix">Download the Power BI report (.pbix)</a></p>
+</section>
+
+<section id="recommendations">
+<h2>Recommendations</h2>
+<p>Based on the findings, the following recommendations are proposed:</p>
+<ol>
+<li><strong>Restore Gross Margin:</strong> Review procurement strategies, negotiate more favourable purchase prices, and renegotiate importation and customs clearance costs to reduce the cost of goods sold and improve gross margin.</li>
+<li><strong>Strengthen Operating Expense Control:</strong> Ensure that expense growth remains below revenue growth. Review selling prices and cost-to-serve to improve the profitability of business operations.</li>
+<li><strong>Reduce Diesel and Energy Costs:</strong> Evaluate the installation of solar or inverter systems across branches to reduce dependence on diesel and fuel for electricity generation and lower recurring energy expenditure.</li>
+<li><strong>Review Payroll Efficiency:</strong> Compare staffing costs with the revenue and profit generated by individual branches to identify areas where staffing levels may be disproportionate to business performance.</li>
+<li><strong>Improve Financial Accountability:</strong> Investigate unassigned departmental expenditure and income to ensure transactions are properly allocated, and financial reporting remains reliable.</li>
+<li><strong>Improve Branch Profitability:</strong> Establish clear profitability targets across branches and introduce performance-based commissions and bonuses to encourage profitable sales rather than revenue growth alone.</li>
+</ol>
+</section>
+
+<section id="conclusion">
+<h2>Conclusion</h2>
+<p>The FinSight Financial Analytics Dashboard provides an interactive view of the company's financial performance between 2024 and 2025, highlighting the disconnect between revenue growth and profitability.</p>
+<p>The analysis revealed that although revenue increased by 52.6%, rising cost of sales and operating expenses placed significant pressure on gross margins and overall financial performance. Procurement and importation costs, staff salaries and wages, and diesel and fuel expenses emerged as major areas requiring further investigation.</p>
+<p>By strengthening procurement practices, improving expense control, addressing departmental accountability gaps and reviewing branch-level cost efficiency, FinSight can work towards converting revenue growth into sustainable profitability.</p>
+<p><strong>Thank You for Reading!</strong></p>
+<p><strong>Contact me:</strong> <a href="mailto:balogunaryke@gmail.com">balogunaryke@gmail.com</a></p>
+</section>
+
+</main>
+
+<script>
+(() => {
+ const links = Array.from(document.querySelectorAll('nav a[href^="#"]'));
+
+ links.forEach(link => {
+  link.addEventListener('click', () => {
+   links.forEach(item => item.classList.remove('is-selected'));
+   link.classList.add('is-selected');
+  });
+ });
+})();
+</script>
+
+</body>
+</html>
